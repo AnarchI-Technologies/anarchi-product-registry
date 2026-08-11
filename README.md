@@ -1,6 +1,6 @@
 # AnarchI Products and Projects Registry
 
-Public metadata-only source of truth for products and operator-facing projects.
+Public metadata-only projection for products and operator-facing projects. Canonical truth remains in validated repository manifests; Kiln compiles this view.
 
 | Product/project | Status | Repository | Notes |
 |---|---|---|---|

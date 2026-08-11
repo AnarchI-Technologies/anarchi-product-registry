@@ -2,3 +2,4 @@ schema_version: 1
 identity: {organization: AnarchI, component: Product Registry, canonical_name: anarchi-product-registry, responsibility: public product and project index, authority: metadata-only}
 repository: {owner: AnarchI-Technologies, name: anarchi-product-registry, visibility: public, status: canonical}
 boundaries: {owns: [product classification and links], forbids: [product implementation, private source publication]}
+generation: {canonical_input: repository anarchi.yaml manifests, compiler: future Kiln registry compiler, bootstrap_mode: manual-verified}
