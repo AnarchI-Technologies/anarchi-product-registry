@@ -3,12 +3,12 @@ family: products-projects
 canonical_source: false
 projection_of: validated-repository-anarchi-manifests
 members:
-  - {id: cerberus, repo: AnarchI-Technologies/cerberus-orchestrator, status: canonical}
-  - {id: wsrs, repo: AnarchI-Technologies/Wallet-Safety-Report-Services, status: live-canonical}
-  - {id: wsrs-frontend, repo: AnarchI-Technologies/anarchi-wsrs-frontend, status: live-canonical}
-  - {id: adforge, repo: AnarchI-Technologies/anarchi-adforge, status: onboarding-preserved}
-  - {id: helm, repo: AnarchI-Technologies/helm, status: existing-audit-required}
-  - {id: vigil, repo: AnarchI-Technologies/vigil, status: existing-audit-required}
-  - {id: anarchi-hub, repo: AnarchI-Technologies/anarchi-hub, status: existing}
+  - {id: cerberus, repo: AnarchI-Technologies/cerberus-orchestrator, status: canonical, implementation_visibility: private}
+  - {id: wsrs, repo: AnarchI-Technologies/Wallet-Safety-Report-Services, status: live-canonical, implementation_visibility: private}
+  - {id: wsrs-frontend, repo: AnarchI-Technologies/anarchi-wsrs-frontend, status: live-canonical, implementation_visibility: private}
+  - {id: adforge, repo: AnarchI-Technologies/anarchi-adforge, status: onboarding-preserved, implementation_visibility: private}
+  - {id: helm, repo: AnarchI-Technologies/helm, status: existing-audit-required, implementation_visibility: private}
+  - {id: vigil, repo: AnarchI-Technologies/vigil, status: existing-audit-required, implementation_visibility: private}
+  - {id: anarchi-hub, repo: AnarchI-Technologies/anarchi-hub, status: existing, implementation_visibility: public}
 retired:
   - {id: moltstation, runnable: false}
