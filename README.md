@@ -4,7 +4,7 @@ Public metadata-only projection for products and operator-facing projects. Canon
 
 | Product/project | Status | Repository | Notes |
 |---|---|---|---|
-| CERBERUS | canonical reconstruction | [cerberus-orchestrator](https://github.com/AnarchI-Technologies/cerberus-orchestrator) | orchestration platform; historical coupled repo retained as lineage |
+| CERBERUS | canonical | [cerberus-orchestrator](https://github.com/AnarchI-Technologies/cerberus-orchestrator) | orchestration platform; historical coupled repo retained as archived lineage |
 | WSRS | live/canonical dependency path | [Wallet-Safety-Report-Services](https://github.com/AnarchI-Technologies/Wallet-Safety-Report-Services) | private implementation |
 | WSRS frontend | live/canonical dependency path | [anarchi-wsrs-frontend](https://github.com/AnarchI-Technologies/anarchi-wsrs-frontend) | preserve behavior |
 | AdForge | onboarding in progress; preserved | [anarchi-adforge](https://github.com/AnarchI-Technologies/anarchi-adforge) | Sam-owned work boundary |
