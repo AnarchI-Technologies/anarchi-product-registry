@@ -1,0 +1,13 @@
+schema_version: 1
+family: products-projects
+canonical_source: true
+members:
+  - {id: cerberus, repo: AnarchI-Technologies/cerberus-orchestrator, status: canonical-reconstruction}
+  - {id: wsrs, repo: AnarchI-Technologies/Wallet-Safety-Report-Services, status: live-canonical}
+  - {id: wsrs-frontend, repo: AnarchI-Technologies/anarchi-wsrs-frontend, status: live-canonical}
+  - {id: adforge, repo: AnarchI-Technologies/anarchi-adforge, status: onboarding-preserved}
+  - {id: helm, repo: AnarchI-Technologies/helm, status: existing-audit-required}
+  - {id: vigil, repo: AnarchI-Technologies/vigil, status: existing-audit-required}
+  - {id: anarchi-hub, repo: AnarchI-Technologies/anarchi-hub, status: existing}
+retired:
+  - {id: moltstation, runnable: false}
